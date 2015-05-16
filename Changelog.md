@@ -325,7 +325,7 @@
   * added new gateway `[CZ]SMS.cz` ([issue #88](https://code.google.com/p/esmska/issues/detail?id=#88), thanks Igor Štefanko)
   * updated Substance library - one more skin, faster redrawing, fixes extremely small fonts on KDE 3 ([issue #89](https://code.google.com/p/esmska/issues/detail?id=#89))
 
-_The older changelog records are available only in the ![http://wiki.esmska.googlecode.com/git/icons/lang/cs.png](http://wiki.esmska.googlecode.com/git/icons/lang/cs.png) Czech language._
+_The older changelog records are available only in the ![https://github.com/kparal/esmska/wiki/icons/lang/cs.png](https://github.com/kparal/esmska/wiki/icons/lang/cs.png) Czech language._
 
 ### 0.11.1
   * _vydáno 4. září 2008_

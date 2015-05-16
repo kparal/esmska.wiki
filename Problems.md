@@ -2,9 +2,9 @@
 
 
 
-![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Is your problem not listed here? Report a [new issue](Issues).
+![https://github.com/kparal/esmska/wiki/icons/info.png](https://github.com/kparal/esmska/wiki/icons/info.png) Is your problem not listed here? Report a [new issue](Issues).
 
-![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Do you have a question? See [FAQ](FAQ).
+![https://github.com/kparal/esmska/wiki/icons/info.png](https://github.com/kparal/esmska/wiki/icons/info.png) Do you have a question? See [FAQ](FAQ).
 
 ## Program doesn't start (first run)
 
@@ -22,7 +22,7 @@
 
 > First of all check whether the message can be sent over the web pages of that gateway (the gateway website can be seen in gateway tooltip, see picture below). If it can't be sent, the program can't work either, because it uses the web gateway internally. If it can be sent, report a new [issue](Issues).
 
-> ![http://wiki.esmska.googlecode.com/git/img/gateway.png](http://wiki.esmska.googlecode.com/git/img/gateway.png)
+> ![https://github.com/kparal/esmska/wiki/img/gateway.png](https://github.com/kparal/esmska/wiki/img/gateway.png)
 
 ## Program is slow
 

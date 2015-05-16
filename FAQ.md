@@ -2,9 +2,9 @@
 
 
 
-![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) If your question is not answered here, ask us. Just visit [Esmska Answers](https://answers.launchpad.net/esmska).
+![https://github.com/kparal/esmska/wiki/icons/info.png](https://github.com/kparal/esmska/wiki/icons/info.png) If your question is not answered here, ask us. Just visit [Esmska Answers](https://answers.launchpad.net/esmska).
 
-![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Do you have a problem? See [Problems](Problems).
+![https://github.com/kparal/esmska/wiki/icons/info.png](https://github.com/kparal/esmska/wiki/icons/info.png) Do you have a problem? See [Problems](Problems).
 
 ## Where are the program configuration files stored?
 
