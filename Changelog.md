@@ -370,7 +370,7 @@ _The older changelog records are available only in the ![http://wiki.esmska.goog
   * _vydáno 10. května 2008_
   * program vás varuje (do konzole), pokud se jej pokusíte spustit na nepodporované verzi Javy (GCJ, OpenJDK, atd)
   * program již nespadne, pokud není požadovaný typ vzhledu dostupný - zejména šlo o GTK na Windows ([issue #48](https://code.google.com/p/esmska/issues/detail?id=#48))
-  * program je nyní možno spouštět přímo z webového prohlížeče pomocí [Java WebStart](JavaWebStart.md)
+  * program je nyní možno spouštět přímo z webového prohlížeče pomocí [Java WebStart](JavaWebStart)
   * byla přidána kontextová nabídka pro práci se schránkou u nejdůležitějších textových polí i pro jiné vzhledy, než je jen Substance ([issue #39](https://code.google.com/p/esmska/issues/detail?id=#39))
   * dialogy s velmi dlouhými zprávami od operátora se již nezobrazují širší než obrazovka ([issue #38](https://code.google.com/p/esmska/issues/detail?id=#38))
   * reference na knihovny projektu jsou nyní v relativních cestách, takže je možné pomocí antu projekt sestavit ihned po stažení, netřeba spouštět NetBeans a nastavovat knihovny

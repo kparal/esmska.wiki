@@ -18,7 +18,7 @@ If you want to download just a source code tarball, visit https://github.com/kpa
 
 ## Packaging
 
-If you are interested in packaging Esmska, read [GetInvolved](GetInvolved#Package_maintainers.md) page.
+If you are interested in packaging Esmska, read [GetInvolved](GetInvolved#Package_maintainers) page.
 
 # Wiki pages
 

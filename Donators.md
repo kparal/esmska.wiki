@@ -1,6 +1,6 @@
 # Project donators
 
-Information how to donate can be found on the [Support](Support.md) page.
+Information how to donate can be found on the [Support](Support) page.
 
 ![http://wiki.esmska.googlecode.com/git/icons/money.png](http://wiki.esmska.googlecode.com/git/icons/money.png) **Thank you to all who support this project!**
 

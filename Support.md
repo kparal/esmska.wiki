@@ -1,6 +1,6 @@
 # Support the project
 
-![http://wiki.esmska.googlecode.com/git/icons/money-32.png](http://wiki.esmska.googlecode.com/git/icons/money-32.png) Please send a **donation** to help with program development and be listed amongst **[donators](Donators.md)** (here on wiki page and also in the program itself). Put your name and _Esmska_ keyword into the donation message text.
+![http://wiki.esmska.googlecode.com/git/icons/money-32.png](http://wiki.esmska.googlecode.com/git/icons/money-32.png) Please send a **donation** to help with program development and be listed amongst **[donators](Donators)** (here on wiki page and also in the program itself). Put your name and _Esmska_ keyword into the donation message text.
 
 | **Flattr** | **Moneybookers** | **PayPal** | **bank account** | **GoPay** |
 |:-----------|:-----------------|:-----------|:-----------------|:----------|
@@ -9,5 +9,5 @@
 
 
 You can also support the project in other ways:
-  * [get involved](GetInvolved.md) in the development
-  * [link](Banners.md) to the project homepage on your websites, blog about it, post it to Facebook, Twitter, etc
+  * [get involved](GetInvolved) in the development
+  * [link](Banners) to the project homepage on your websites, blog about it, post it to Facebook, Twitter, etc

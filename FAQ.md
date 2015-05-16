@@ -4,7 +4,7 @@
 
 ![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) If your question is not answered here, ask us. Just visit [Esmska Answers](https://answers.launchpad.net/esmska).
 
-![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Do you have a problem? See [Problems](Problems.md).
+![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Do you have a problem? See [Problems](Problems).
 
 ## Where are the program configuration files stored?
 
@@ -20,7 +20,7 @@
 ## Where is the program log stored?
 > You can find the log:
     * Mac OS: `~/Library/Logs/Esmska.log`
-    * Other systems: `console.log` in your [configuration directory](#Where_are_the_program_configuration_files_stored?.md)
+    * Other systems: `console.log` in your [configuration directory](#Where_are_the_program_configuration_files_stored?)
 
 > The log is mainly useful when solving problems. When reporting issues the developers will probably ask you for it.
 
@@ -30,7 +30,7 @@
 > Note: Mac OS users will use the _⌘ Cmd_ key instead of _Control_.
 
 ## When will it be possible to send messages to MY favorite gateway?
-> It is not possible that we support every thinkable world gateway. But we created a [pluggable gateway system](GatewayHowto.md) which allows _anyone_ (even you) with a little skill to create the support for that gateway. It consists only from a simple file which describes how to send a message through that gateway. It should be easy for any average programmer. Send us this file (or find someone who can do it) and we will include it in a subsequent release.
+> It is not possible that we support every thinkable world gateway. But we created a [pluggable gateway system](GatewayHowto) which allows _anyone_ (even you) with a little skill to create the support for that gateway. It consists only from a simple file which describes how to send a message through that gateway. It should be easy for any average programmer. Send us this file (or find someone who can do it) and we will include it in a subsequent release.
 
 ## How to import contacts from my favorite application?
 > The application must support exporting contacts to vCard format (vcf file) or it must natively supported by Esmska (see _Import contacts_ dialog). Here is some more info for popular applications:
@@ -38,7 +38,7 @@
     * Mozilla Thunderbird - install [MoreFunctionsForAddressBook](http://nic-nac-project.de/~kaosmos/morecols-en.html) extension, open address book, right click on _Personal Contacts_ folder and choose _Export as vcf_.
 
 ## How can I create a launcher on desktop/panel?
-> The easiest way is usually to install the program from installable package created for your operating system or use [Java WebStart](JavaWebStart.md).
+> The easiest way is usually to install the program from installable package created for your operating system or use [Java WebStart](JavaWebStart).
 
 > If you want to use the system-independent package, you have these possibilities:
     * Linux users may add a [launcher](https://help.ubuntu.com/community/HowToAddaLauncher) anywhere. Use `esmska.sh` file as a _Command_ and `icons/esmska.svg` as an _Icon_.
@@ -47,7 +47,7 @@
 > There are some icons placed in the program folder so you can attach an icon to your new launcher. I recommend using the SVG icon which you can scale to any size without losing any quality. (Unfortunately Windows users can use only the ICO icon because the system does not allow them any better format.)
 
 ## Is it possible to run the program from removable drive (e.g. usb flashdrive)?
-> There is a portable version of the program available for MS Windows, see [Download](Download.md) page.
+> There is a portable version of the program available for MS Windows, see [Download](Download) page.
 
 > Second option is to run the program from a terminal with option `--portable`, i.e.
 ```
@@ -69,7 +69,7 @@ java -jar esmska.jar --portable
 ```
 java -jar esmska.jar --help
 ```
-> or on Windows without [Java](Java.md) installed (using the bundled one):
+> or on Windows without [Java](Java) installed (using the bundled one):
 ```
 jre\bin\java.exe -jar esmska.jar --help
 ```
@@ -79,7 +79,7 @@ jre\bin\java.exe -jar esmska.jar --help
 > Note for Mac users: If you installed Esmska from dmg file, it's kind of hard to run it from the terminal - you have to traverse inside to the app bundle, where program files are located. Second option is to download common platform-independent package and use that one.
 
 ## How to use Esmska easily on multiple computers?
-> You'd probably like to have all your contacts/settings/history synchronized on all your computers. Esmska doesn't have native support for that. But you can use some third-party tool like [Dropbox](https://www.dropbox.com/) and synchronize your [configuration directory](#Where_are_the_program_configuration_files_stored?.md).
+> You'd probably like to have all your contacts/settings/history synchronized on all your computers. Esmska doesn't have native support for that. But you can use some third-party tool like [Dropbox](https://www.dropbox.com/) and synchronize your [configuration directory](#Where_are_the_program_configuration_files_stored?).
 
 > Read more at [SyncOtherFolders](http://wiki.dropbox.com/TipsAndTricks/SyncOtherFolders) and [Symlink Semantics and Workarounds](http://wiki.dropbox.com/Symlink%20Semantics%20and%20Workarounds).
 
@@ -135,4 +135,4 @@ java -Duser.language=en -jar esmska.jar
   * http://wiki.androidforum.cz/index.php/SMS_zadarmo
 
 ## How can I support the project?
-> By many ways, from donations to blogging about this project and telling all your friends. You can read more details on the [Support](Support.md) page. Thank you!
+> By many ways, from donations to blogging about this project and telling all your friends. You can read more details on the [Support](Support) page. Thank you!

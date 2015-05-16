@@ -15,9 +15,9 @@
 </tbody>
 </table>
 
-![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Latest program version is: **1.9** (see [list of changes](Changelog.md))
+![http://wiki.esmska.googlecode.com/git/icons/info.png](http://wiki.esmska.googlecode.com/git/icons/info.png) Latest program version is: **1.9** (see [list of changes](Changelog))
 
-![http://wiki.esmska.googlecode.com/git/icons/money-32.png](http://wiki.esmska.googlecode.com/git/icons/money-32.png) **Please consider a [donation](Support.md) for this open source project.**
+![http://wiki.esmska.googlecode.com/git/icons/money-32.png](http://wiki.esmska.googlecode.com/git/icons/money-32.png) **Please consider a [donation](Support) for this open source project.**
 
 
 ---
@@ -45,9 +45,9 @@ yum install esmska
 
 ### ![http://wiki.esmska.googlecode.com/git/icons/logo/tux-32.png](http://wiki.esmska.googlecode.com/git/icons/logo/tux-32.png) Generic Linux
 
-  * If you have a distribution using deb packages, try using the same approach as for [Ubuntu](#Ubuntu.md). If that doesn't work, try to download and install the single [deb file](http://download.opensuse.org/repositories/Java:/esmska/common-deb/all/).
+  * If you have a distribution using deb packages, try using the same approach as for [Ubuntu](#Ubuntu). If that doesn't work, try to download and install the single [deb file](http://download.opensuse.org/repositories/Java:/esmska/common-deb/all/).
   * If you have a distribution using RPM packages, try making your package manager to use [this repository](http://download.opensuse.org/repositories/Java:/esmska/common/). If that doesn't work, try to download and install the single [RPM file](http://download.opensuse.org/repositories/Java:/esmska/common/noarch/).
-  * In other cases, you'll probably need to use the [multi-platform package](#Multi-platform_package.md).
+  * In other cases, you'll probably need to use the [multi-platform package](#Multi-platform_package).
 
 ### ![http://wiki.esmska.googlecode.com/git/icons/logo/macosx-32.png](http://wiki.esmska.googlecode.com/git/icons/logo/macosx-32.png) Mac OS X
 
@@ -55,7 +55,7 @@ yum install esmska
 
 Requires Intel-based Mac running Mac OS X 10.7.3 (Lion) or later. Java is bundled to application so there is no need to download it manually. To install the application, open .dmg file and then drag and drop the application to your Applications folder.
 
-If you are running Esmska for a first time, hold Control (Ctrl) key and then click on the Esmska icon. While still holding Control key, click on Open item from popup menu. Dialog will appear and after that, please confirm that you are willing to launch application downloaded from this page. This is because Esmska isn't digitally signed so OS X needs your explicit approval for security reasons. For more information, please see [[Java](Java.md)] page.
+If you are running Esmska for a first time, hold Control (Ctrl) key and then click on the Esmska icon. While still holding Control key, click on Open item from popup menu. Dialog will appear and after that, please confirm that you are willing to launch application downloaded from this page. This is because Esmska isn't digitally signed so OS X needs your explicit approval for security reasons. For more information, please see [[Java](Java)] page.
 
 Package maintainer: [Marian Bouček](mailto:marianboucek_at_seznam_dot_cz?subject=Esmska%20Mac%20OS%20X%20package)
 
@@ -112,7 +112,7 @@ Use [7-Zip](http://www.7-zip.org/) to unpack the archive.
 ## Special options
 
 ### ![http://wiki.esmska.googlecode.com/git/icons/package-32.png](http://wiki.esmska.googlecode.com/git/icons/package-32.png) Multi-platform package
-You can download a package which works in any operating system, provided that you have [Java](Java.md) installed. Just unpack the archive and run the program.
+You can download a package which works in any operating system, provided that you have [Java](Java) installed. Just unpack the archive and run the program.
 
 ![http://wiki.esmska.googlecode.com/git/icons/download-24.png](http://wiki.esmska.googlecode.com/git/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/esmska-1.9.tar.gz)
 
@@ -120,14 +120,14 @@ Windows users: Use [7-Zip](http://www.7-zip.org/) to unpack the archive (twice).
 
 ### ![http://wiki.esmska.googlecode.com/git/icons/bug-32.png](http://wiki.esmska.googlecode.com/git/icons/bug-32.png) Unstable releases
 
-We will be very happy if you [get involved](GetInvolved#Betatesting.md), start using our unstable beta releases and [report](Issues.md) bugs that you find. Also see the [changelog](Changelog.md).
+We will be very happy if you [get involved](GetInvolved#Betatesting), start using our unstable beta releases and [report](Issues) bugs that you find. Also see the [changelog](Changelog).
 
 Download:
   * Multi-platform package: _no unstable release at the moment_
-  * Arch: See [instructions](#Arch.md).
+  * Arch: See [instructions](#Arch).
 
 
 ---
 
 
-![http://wiki.esmska.googlecode.com/git/icons/money-32.png](http://wiki.esmska.googlecode.com/git/icons/money-32.png) **Please consider a [donation](Support.md) for this open source project.**
+![http://wiki.esmska.googlecode.com/git/icons/money-32.png](http://wiki.esmska.googlecode.com/git/icons/money-32.png) **Please consider a [donation](Support) for this open source project.**

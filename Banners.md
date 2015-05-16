@@ -20,4 +20,4 @@ All graphics is under [![](http://i.creativecommons.org/l/by-sa/3.0/80x15.png)](
 
 ---
 
-![http://wiki.esmska.googlecode.com/git/icons/art.png](http://wiki.esmska.googlecode.com/git/icons/art.png) Do you have art skills? Please [get involved](GetInvolved.md) and help us create more and better icons and banners.
+![http://wiki.esmska.googlecode.com/git/icons/art.png](http://wiki.esmska.googlecode.com/git/icons/art.png) Do you have art skills? Please [get involved](GetInvolved) and help us create more and better icons and banners.

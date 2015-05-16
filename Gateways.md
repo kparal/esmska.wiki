@@ -38,4 +38,4 @@ Find a programmer and ask him to create support for your desired gateway. We wil
 
 # Willing to implement a new gateway support?
 
-See our guide [how to create support for a new gateway](GatewayHowto.md). There is also a list of [current gateway requests](http://code.google.com/p/esmska/issues/list?q=label:Type-Gateway).
+See our guide [how to create support for a new gateway](GatewayHowto). There is also a list of [current gateway requests](http://code.google.com/p/esmska/issues/list?q=label:Type-Gateway).
