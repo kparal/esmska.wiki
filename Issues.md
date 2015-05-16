@@ -15,4 +15,4 @@ You can report bugs by creating a new issue. **Before that** please do the follo
   1. Search the [list of all issues](http://code.google.com/p/esmska/issues/list?can=1) if somebody has not already reported your problem.
   1. **If you have a problem with a gateway** then first of all check whether the message can be sent over the [web pages](Problems#Gateway_doesn%27t_work) of that gateway. If not, the program can't work either, because it uses the web gateway internally.
 
-Do you still believe you are the first one with the problem? OK, then ![https://github.com/kparal/esmska/wiki/icons/issue.png](https://github.com/kparal/esmska/wiki/icons/issue.png) **[report a new issue](http://code.google.com/p/esmska/issues/entry)**.
+Do you still believe you are the first one with the problem? OK, then ![](https://github.com/kparal/esmska/wiki/icons/issue.png) **[report a new issue](http://code.google.com/p/esmska/issues/entry)**.

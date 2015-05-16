@@ -14,7 +14,7 @@ Help us to improve and further develop this project, all the users will apprecia
 
 ## Announcements
 
-If you want to get involved in Esmska, like being a translator, a betatester or a package maintainer, please subscribe to the ![https://github.com/kparal/esmska/wiki/icons/feed.png](https://github.com/kparal/esmska/wiki/icons/feed.png) [feed](http://feeds.launchpad.net/esmska/announcements.atom) of the [announcements](https://launchpad.net/esmska/+announcements). You could also be interested in some of the [project feeds](http://code.google.com/p/esmska/feeds).
+If you want to get involved in Esmska, like being a translator, a betatester or a package maintainer, please subscribe to the ![](https://github.com/kparal/esmska/wiki/icons/feed.png) [feed](http://feeds.launchpad.net/esmska/announcements.atom) of the [announcements](https://launchpad.net/esmska/+announcements). You could also be interested in some of the [project feeds](http://code.google.com/p/esmska/feeds).
 
 ## Betatesting
 

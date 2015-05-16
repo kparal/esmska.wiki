@@ -15,9 +15,9 @@
 </tbody>
 </table>
 
-![https://github.com/kparal/esmska/wiki/icons/info.png](https://github.com/kparal/esmska/wiki/icons/info.png) Latest program version is: **1.9** (see [list of changes](Changelog))
+![](https://github.com/kparal/esmska/wiki/icons/info.png) Latest program version is: **1.9** (see [list of changes](Changelog))
 
-![https://github.com/kparal/esmska/wiki/icons/money-32.png](https://github.com/kparal/esmska/wiki/icons/money-32.png) **Please consider a [donation](Support) for this open source project.**
+![](https://github.com/kparal/esmska/wiki/icons/money-32.png) **Please consider a [donation](Support) for this open source project.**
 
 
 ---
@@ -25,7 +25,7 @@
 
 ## Installation details
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/arch-32.png](https://github.com/kparal/esmska/wiki/icons/logo/arch-32.png) Arch
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/arch-32.png) Arch
 
 Run this command in the terminal:
 ```
@@ -34,7 +34,7 @@ pacman -S esmska
 
 Unstable releases can be found at [aur.archlinux.org](http://aur.archlinux.org/packages.php?ID=30579).
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/fedora-32.png](https://github.com/kparal/esmska/wiki/icons/logo/fedora-32.png) Fedora
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/fedora-32.png) Fedora
 
 Run these commands in the terminal:
 ```
@@ -43,15 +43,15 @@ curl 'http://download.opensuse.org/repositories/Java:/esmska/common/Java:esmska.
 yum install esmska
 ```
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/tux-32.png](https://github.com/kparal/esmska/wiki/icons/logo/tux-32.png) Generic Linux
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/tux-32.png) Generic Linux
 
   * If you have a distribution using deb packages, try using the same approach as for [Ubuntu](#Ubuntu). If that doesn't work, try to download and install the single [deb file](http://download.opensuse.org/repositories/Java:/esmska/common-deb/all/).
   * If you have a distribution using RPM packages, try making your package manager to use [this repository](http://download.opensuse.org/repositories/Java:/esmska/common/). If that doesn't work, try to download and install the single [RPM file](http://download.opensuse.org/repositories/Java:/esmska/common/noarch/).
   * In other cases, you'll probably need to use the [multi-platform package](#Multi-platform_package).
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/macosx-32.png](https://github.com/kparal/esmska/wiki/icons/logo/macosx-32.png) Mac OS X
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/macosx-32.png) Mac OS X
 
-![https://github.com/kparal/esmska/wiki/icons/download-24.png](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](https://www.dropbox.com/s/tkx81ynj4z6f348/Esmska-1.9.0.dmg?dl=0)
+![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](https://www.dropbox.com/s/tkx81ynj4z6f348/Esmska-1.9.0.dmg?dl=0)
 
 Requires Intel-based Mac running Mac OS X 10.7.3 (Lion) or later. Java is bundled to application so there is no need to download it manually. To install the application, open .dmg file and then drag and drop the application to your Applications folder.
 
@@ -59,7 +59,7 @@ If you are running Esmska for a first time, hold Control (Ctrl) key and then cli
 
 Package maintainer: [Marian Bouček](mailto:marianboucek_at_seznam_dot_cz?subject=Esmska%20Mac%20OS%20X%20package)
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/mandriva-32.png](https://github.com/kparal/esmska/wiki/icons/logo/mandriva-32.png) Mandriva / Mageia
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/mandriva-32.png) Mandriva / Mageia
 
 Run these commands in the terminal:
 ```
@@ -70,7 +70,7 @@ urpmi esmska
 
 Package maintainer: [Petr Šafařík](mailto:petos_at_mandrivalinux_dot_cz?subject=Esmska%20Mandriva%20package)
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/opensuse-32.png](https://github.com/kparal/esmska/wiki/icons/logo/opensuse-32.png) openSUSE
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/opensuse-32.png) openSUSE
 
 Click on this button [![](https://github.com/kparal/esmska/wiki/icons/opensuse-1click.png)](http://software.opensuse.org/ymp/Java:esmska/common/esmska.ymp) or run these commands in the terminal:
 ```
@@ -79,7 +79,7 @@ zypper addrepo 'http://download.opensuse.org/repositories/Java:/esmska/common/' 
 zypper install esmska
 ```
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/ubuntu-32.png](https://github.com/kparal/esmska/wiki/icons/logo/ubuntu-32.png) Ubuntu
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/ubuntu-32.png) Ubuntu
 
 Run these commands in the terminal:
 
@@ -91,17 +91,17 @@ apt-get update
 apt-get install esmska
 ```
 
-### ![https://github.com/kparal/esmska/wiki/icons/logo/windows-32.png](https://github.com/kparal/esmska/wiki/icons/logo/windows-32.png) Windows
+### ![](https://github.com/kparal/esmska/wiki/icons/logo/windows-32.png) Windows
 
 It is strongly recommended to uninstall any previous versions before installing a new one.
 
-![https://github.com/kparal/esmska/wiki/icons/download-24.png](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9-setup.exe)
+![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9-setup.exe)
 
-### ![https://github.com/kparal/esmska/wiki/icons/portable-32.png](https://github.com/kparal/esmska/wiki/icons/portable-32.png) Windows Portable
+### ![](https://github.com/kparal/esmska/wiki/icons/portable-32.png) Windows Portable
 
 You can put portable version on removable media (USB flash drives) and use it on any other Windows computer (at school, cafés, etc).
 
-![https://github.com/kparal/esmska/wiki/icons/download-24.png](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9-portable.7z)
+![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9-portable.7z)
 
 Use [7-Zip](http://www.7-zip.org/) to unpack the archive.
 
@@ -111,14 +111,14 @@ Use [7-Zip](http://www.7-zip.org/) to unpack the archive.
 
 ## Special options
 
-### ![https://github.com/kparal/esmska/wiki/icons/package-32.png](https://github.com/kparal/esmska/wiki/icons/package-32.png) Multi-platform package
+### ![](https://github.com/kparal/esmska/wiki/icons/package-32.png) Multi-platform package
 You can download a package which works in any operating system, provided that you have [Java](Java) installed. Just unpack the archive and run the program.
 
-![https://github.com/kparal/esmska/wiki/icons/download-24.png](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/esmska-1.9.tar.gz)
+![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/esmska-1.9.tar.gz)
 
 Windows users: Use [7-Zip](http://www.7-zip.org/) to unpack the archive (twice).
 
-### ![https://github.com/kparal/esmska/wiki/icons/bug-32.png](https://github.com/kparal/esmska/wiki/icons/bug-32.png) Unstable releases
+### ![](https://github.com/kparal/esmska/wiki/icons/bug-32.png) Unstable releases
 
 We will be very happy if you [get involved](GetInvolved#Betatesting), start using our unstable beta releases and [report](Issues) bugs that you find. Also see the [changelog](Changelog).
 
@@ -130,4 +130,4 @@ Download:
 ---
 
 
-![https://github.com/kparal/esmska/wiki/icons/money-32.png](https://github.com/kparal/esmska/wiki/icons/money-32.png) **Please consider a [donation](Support) for this open source project.**
+![](https://github.com/kparal/esmska/wiki/icons/money-32.png) **Please consider a [donation](Support) for this open source project.**
