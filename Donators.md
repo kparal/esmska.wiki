@@ -10,8 +10,10 @@ Information how to donate can be found on the [Support](Support) page.
 
 ## One-time donations
 
+|Date|Name|Amount|
+|:---|:---|:-----|
+| 2016-01-26 | **Antonín Karásek** | **CZK 200** |
 | 2014-09-29 | Tomáš Kufa | EUR 2.5 |
-|:-----------|:-------------|:--------|
 | 2014-01-30 | Petr Weinert | EUR 5   |
 | 2013-10-07 | **Antonín Vodička** | **CZK 200** |
 | 2013-04-08 | Rapear       | CZK 100 |
