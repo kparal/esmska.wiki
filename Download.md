@@ -95,13 +95,13 @@ apt-get install esmska
 
 It is strongly recommended to uninstall any previous versions before installing a new one.
 
-![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9-setup.exe)
+![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9.1-setup.exe)
 
 ### ![](https://github.com/kparal/esmska/wiki/icons/portable-32.png) Windows Portable
 
 You can put portable version on removable media (USB flash drives) and use it on any other Windows computer (at school, cafés, etc).
 
-![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9-portable.7z)
+![](https://github.com/kparal/esmska/wiki/icons/download-24.png) [Download Esmska](http://ripper.profitux.cz/esmska/packages/Esmska-1.9.1-portable.7z)
 
 Use [7-Zip](http://www.7-zip.org/) to unpack the archive.
 
