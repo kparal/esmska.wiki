@@ -47,7 +47,7 @@ yum install esmska
 
   * If you have a distribution using deb packages, try using the same approach as for [Ubuntu](#Ubuntu). If that doesn't work, try to download and install the single [deb file](http://download.opensuse.org/repositories/Java:/esmska/common-deb/all/).
   * If you have a distribution using RPM packages, try making your package manager to use [this repository](http://download.opensuse.org/repositories/Java:/esmska/common/). If that doesn't work, try to download and install the single [RPM file](http://download.opensuse.org/repositories/Java:/esmska/common/noarch/).
-  * In other cases, you'll probably need to use the [multi-platform package](#Multi-platform_package).
+  * In other cases, you'll probably need to use the [multi-platform package](#-multi-platform-package).
 
 ### ![](https://github.com/kparal/esmska/wiki/icons/logo/macosx-32.png) Mac OS X
 
